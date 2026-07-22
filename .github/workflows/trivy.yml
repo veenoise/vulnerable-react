@@ -1,4 +1,4 @@
-name: Scandemo Table Output
+name: Scan Table Output
 
 on:
   pull_request:
